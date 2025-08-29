@@ -1,4 +1,4 @@
-package com.thetestingacademy.pages.PageObjectModel.PageObjectModel.vwo;
+package com.thetestingacademy.pages.PageObjectModel.vwo;
 
 import com.thetestingacademy.base.CommonToAllPage;
 import org.openqa.selenium.By;

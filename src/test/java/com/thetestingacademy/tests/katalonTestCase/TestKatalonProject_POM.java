@@ -1,4 +1,25 @@
 package com.thetestingacademy.tests.katalonTestCase;
 
-public class TestKatalonProject_POM {
+
+import com.thetestingacademy.base.CommonToAllTest;
+import io.qameta.allure.Description;
+import io.qameta.allure.Owner;
+import org.testng.annotations.Test;
+
+import static org.assertj.core.api.Assertions.assertThat;
+
+public class TestKatalonProject_POM  extends CommonToAllTest {
+
+
+    @Owner("Suraj Dubey")
+    @Description("Verify that the login to the ")
+    @Test
+    public void testLoginNegativeVWO() {
+
+
+
+    }
+
+
+
 }

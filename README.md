@@ -1,6 +1,6 @@
 # Selenium Automation Framework(with Java)
 
-- Author - Pramod Dutta
+- Author - Suraj Dubey
 
 - Java, Selenium, TestNG
 - Maven, AssertJ, POM
